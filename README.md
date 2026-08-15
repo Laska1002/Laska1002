@@ -1,16 +1,103 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**Laska1002/Laska1002** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Mauricio Lascano 👋
 
-Here are some ideas to get you started:
+### Full-Stack Software Developer · Product Engineer · Co-founder at Kivora Soft
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Building maintainable web, mobile, and API-driven products from Ecuador 🇪🇨
+
+[Kivora Soft](https://www.kivorasoft.com/es) · [Contact](mailto:team@kivorasoft.com)
+
+</div>
+
+## About me
+
+I am a software developer with professional experience in financial platforms, business systems, mobile applications, and digital products. I work across the delivery lifecycle—from requirements and UI/UX decisions to implementation, integrations, quality assurance, and deployment support.
+
+- Full-stack experience with a strong focus on frontend architecture and API-driven products.
+- Professional background in banking and financial technology projects.
+- Experience building responsive web applications and hybrid mobile experiences.
+- Focused on clean architecture, maintainability, security, performance, and user experience.
+- Open to remote work, freelance projects, and technical collaboration.
+
+## Technology stack
+
+| Area | Technologies |
+| --- | --- |
+| Backend | .NET, C#, Ruby on Rails, Node.js, Python, REST APIs |
+| Frontend | Next.js, React, Angular, Ionic, TypeScript, JavaScript, HTML, SCSS, Tailwind CSS |
+| Mobile | Ionic, Capacitor, Angular |
+| Databases | PostgreSQL, MySQL, MongoDB |
+| Cloud & tools | Docker, Azure, Vercel, Nginx, Git, GitHub, Figma |
+| Practices | Clean Architecture, responsive design, API integration, UI/UX, Agile delivery |
+
+## Selected professional work
+
+### Banco Atlántida Ecuador
+
+**Full-Stack Developer through Reditum · Approximately 12 months**
+
+Participated throughout the project lifecycle, from requirements analysis to deployment support. I was responsible for the end-to-end frontend implementation while collaborating with the Reditum team on integrations and delivery.
+
+`Next.js` `TypeScript` `JavaScript` `SCSS`
+
+[View public platform](https://bancoatlantida.ec/)
+
+### Orbit Couples
+
+**Frontend Developer · Approximately 6 months**
+
+Led the complete frontend development of a hybrid application, including architecture, responsive interfaces, navigation, authentication flows, REST integration, and mobile adaptation. I also contributed to backend implementation and integration activities.
+
+`Angular` `Ionic` `Capacitor` `TypeScript` `SCSS` `REST APIs`
+
+[View application](https://api.orbitcouples.com/auth-entry)
+
+### Kivora Soft
+
+**Co-founder & Frontend/Product Engineer**
+
+Co-founded an Ecuadorian software studio focused on web and mobile products, APIs, MVPs, and business systems. I designed the UI/UX and developed the corporate website frontend, including its visual system, responsive behavior, interactions, and production deployment.
+
+`Next.js` `TypeScript` `Tailwind CSS` `UI/UX` `Vercel`
+
+[Visit Kivora Soft](https://www.kivorasoft.com/es)
+
+### Reditum
+
+**Software Developer · Approximately 24 months**
+
+Contributed to the evolution of a private financial platform by implementing UI/UX improvements, frontend interfaces, and functionality integrated with backend services in a collaborative development environment.
+
+`Ruby on Rails` `JavaScript` `CSS`
+
+[View public platform](https://reditum.global/users/sign_in)
+
+> Some professional projects listed here were developed within private teams or under confidentiality agreements. Source code, internal architecture, business rules, credentials, client data, and proprietary information are intentionally not disclosed.
+
+## Public engineering project
+
+### Chat Geológico
+
+An experimental conversational assistant for querying geological thesis information stored in SQLite. It combines a Streamlit interface, LangChain SQL tooling, and a locally executed language model through Ollama.
+
+`Python` `Streamlit` `LangChain` `Ollama` `SQLite`
+
+[View repository](https://github.com/Laska1002/chat-geologico)
+
+## What I value in software
+
+- Clear architecture and explicit responsibilities.
+- Secure handling of credentials and sensitive data.
+- Interfaces that are accessible, responsive, and easy to use.
+- Code that teams can understand, test, maintain, and evolve.
+- Technical decisions aligned with real business needs.
+
+## Let's connect
+
+I am open to remote opportunities, freelance projects, product collaborations, and conversations about software architecture and digital transformation.
+
+- Website: [kivorasoft.com](https://www.kivorasoft.com/es)
+- Email: [team@kivorasoft.com](mailto:team@kivorasoft.com)
+- GitHub: [@Laska1002](https://github.com/Laska1002)
+
