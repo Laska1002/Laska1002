@@ -24,12 +24,12 @@ I am a software developer with professional experience in financial platforms, b
 
 | Area | Technologies |
 | --- | --- |
-| Backend | .NET, C#, Ruby on Rails, Node.js, Python, REST APIs |
+| Backend | .NET, C#, Ruby on Rails, Node.js, NestJS, Python, REST APIs |
 | Frontend | Next.js, React, Angular, Ionic, TypeScript, JavaScript, HTML, SCSS, Tailwind CSS |
 | Mobile | Ionic, Capacitor, Angular |
-| Databases | PostgreSQL, MySQL, MongoDB |
-| Cloud & tools | Docker, Azure, Vercel, Nginx, Git, GitHub, Figma |
-| Practices | Clean Architecture, responsive design, API integration, UI/UX, Agile delivery |
+| Databases & ORM | PostgreSQL, MySQL, MongoDB, Prisma ORM |
+| Cloud & tools | Docker, Azure, Vercel, Nginx, Git, GitHub, GitHub Actions, Figma |
+| Practices | Clean Architecture, CI/CD, payment integration, responsive design, API integration, UI/UX, Agile delivery |
 
 ## Selected professional work
 
@@ -42,6 +42,18 @@ Participated throughout the project lifecycle, from requirements analysis to dep
 `Next.js` `TypeScript` `JavaScript` `SCSS`
 
 [View public platform](https://bancoatlantida.ec/)
+
+### Impulse
+
+**Full-Stack Developer · Payment Integrations & Delivery Infrastructure**
+
+Contributed to an online ticketing platform for selling event tickets and managing digital payment flows. I worked across the React frontend, NestJS backend, and PostgreSQL data layer with Prisma ORM, with primary ownership of payment integrations through PayPhone, PayPal, and bank transfers.
+
+I configured the staging and production environments on the server and implemented CI/CD workflows with GitHub Actions. I also developed an AI-assisted model to identify bank-transfer payments and automate their approval or rejection flow, improving processing consistency, traceability, and operational efficiency.
+
+`React` `NestJS` `PostgreSQL` `Prisma ORM` `PayPhone` `PayPal` `GitHub Actions` `CI/CD` `AI`
+
+[View public platform](http://158.69.219.17:3010/)
 
 ### Orbit Couples
 
